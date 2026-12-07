@@ -1,173 +1,106 @@
 <div align="center">
 
-#   Gaurang Jagtap
+# Gaurang Jagtap
 
-### 💻  Software Developer · Backend Development · APIs · Testing
+### Full Stack Software Engineer · Node.js · TypeScript · Next.js · Java · PostgreSQL
 
-Software Engineering postgraduate based in the United Kingdom, with practical experience supporting backend applications, REST APIs, databases, testing, debugging and Agile software delivery.
+I studied marketing because I wanted to be the bridge between business and IT.<br>
+Along the way I realised I'd rather build the software myself.
 
 [🌐 Portfolio](https://gaurang-portfolio-nine.vercel.app/) ·
-[💼 GitHub](https://github.com/Gaurang58) ·
+[💼 LinkedIn](https://www.linkedin.com/in/gaurang-jagtap-013745244/) ·
 [📧 Email](mailto:gaurangjagtap@gmail.com)
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 👋 About me
 
-I am a Software Developer with hands-on experience in backend development and application support.
+I'm a full stack software engineer who enjoys the point where a real business problem meets clean, well-tested code.
 
-My professional experience includes validating REST API behaviour, investigating application defects, working with SQL and NoSQL databases, supporting Git-based development workflows and collaborating with developers, testers, cloud engineers and Agile delivery teams.
-
-I am particularly interested in backend engineering, API development, software quality and workflow automation.
-
-* 📍 Based in the United Kingdom
-* 🎓 MSc Software Engineering graduate from the University of Westminster
-* ⚙️ Experienced with Node.js, Express.js, JavaScript, Python, SQL and MongoDB
-* 🧪 Familiar with unit testing, integration testing, Jest and test-driven development
-* 🚀 Exposure to Git workflows, pull requests, CI/CD, Docker and cloud environments
-* 🤝 Open to Junior Developer, Backend Developer and Software Engineer opportunities
+- 🔭 **Now:** Full Stack Developer at Anima People, building an AI-driven cybersecurity platform (Next.js, Node.js, TypeScript, PostgreSQL)
+- 🏗️ **Built:** Tap Review, my own NFC + QR review card with a live analytics dashboard, taken from idea to a live demo
+- 🎓 **Studied:** MSc Software Engineering, University of Westminster (Merit)
+- 🤖 **Work with:** Claude Code, GitHub Copilot and OpenAI Codex every day to ship faster
+- 📍 **Based in:** Nottingham, UK · open to full stack and backend developer roles across the UK
 
 ---
 
-## 🛠️ Technical Skills
+## 🛠️ Tech stack
 
-<table>
-<tr>
-<td><strong>⚙️ Backend Development</strong></td>
-<td>JavaScript, Node.js, Express.js, Python and REST APIs</td>
-</tr>
-<tr>
-<td><strong>🗄️ Databases</strong></td>
-<td>SQL, MySQL, MongoDB, NoSQL and basic schema design</td>
-</tr>
-<tr>
-<td><strong>🧪 Testing</strong></td>
-<td>Jest, unit testing, integration testing, API testing and TDD fundamentals</td>
-</tr>
-<tr>
-<td><strong>🔧 Developer Tools</strong></td>
-<td>Git, GitHub, GitLab, Postman, VS Code, Jupyter Notebook and Docker</td>
-</tr>
-<tr>
-<td><strong>🚀 Software Delivery</strong></td>
-<td>Agile, Scrum, SDLC, pull requests, CI/CD exposure and technical documentation</td>
-</tr>
-<tr>
-<td><strong>🐞 Engineering Practices</strong></td>
-<td>Debugging, troubleshooting, defect investigation, release support and code review workflows</td>
-</tr>
-</table>
+| Area | Tools |
+| --- | --- |
+| **Languages** | JavaScript, TypeScript, Java, Python, SQL |
+| **Frontend** | React, Next.js |
+| **Backend** | Node.js, Express.js, Spring Boot, REST APIs |
+| **Databases** | PostgreSQL, MongoDB, MySQL, Supabase |
+| **Cloud & DevOps** | Microsoft Azure (AKS), Docker, GitHub Actions, GitLab CI/CD, Terraform, Vercel |
+| **Testing** | Jest, Mocha, unit and integration testing, TDD |
+| **Tools** | Git, Postman, Jira, Grafana, Power BI |
 
 ---
 
-## 🚀 Selected Projects
+## 🚀 Featured projects
 
-### 🤖 Assisted Job Bot
+### 📲 Tap Review
+An NFC + QR desk card that takes customers straight to a store's Google review page, with no app or sign-up. A role-based dashboard (admin, area manager, bureau manager, staff) tracks taps vs scans by store, city and area, with trends, busiest-time heat maps and CSV export. Fair by design: no review filtering, no incentives, no customer data collected.
 
-A job-search automation project designed to help organise vacancies and support application workflows.
+**Stack:** Supabase · Vercel · role-based access · analytics dashboard
+[View live site](https://tapnreview-chi.vercel.app/)
 
-**Focus:** Python, automation, data processing and workflow design
+### 📚 Cloud-Native Bookstore Platform
+Multi-repo bookstore with React front ends, a tested Node.js and Express API on MongoDB, reusable CI/CD pipelines, and Azure infrastructure defined in Terraform.
 
+**Stack:** React · Node.js · Express · MongoDB · Docker · Terraform · Azure
+[Read the case study](https://gaurang-portfolio-nine.vercel.app/projects/cloud-native-bookstore)
+
+### 🤖 AI-Assisted Job Search Bot
+A scheduled Python workflow that fetches job postings from APIs, removes duplicates, scores each one, stores results in SQLite and emails a ranked daily report.
+
+**Stack:** Python · REST APIs · SQLite · GitHub Actions
 [View repository](https://github.com/Gaurang58/assisted-job-bot)
 
----
-
 ### 🏠 Airbnb Web API
+A property-booking backend with REST endpoints for customer, booking and service workflows, backed by a database.
 
-A property-booking backend application demonstrating REST API development, business workflows and database integration.
-
-**Focus:** Node.js, Express.js, REST APIs and databases
-
+**Stack:** Node.js · Express.js · REST APIs · SQL/NoSQL
 [View repository](https://github.com/Gaurang58/AirbnbWebapi)
 
----
+### 🎟️ Cinema Tickets Service
+A Node.js service that enforces ticket pricing and purchase rules, built test-first.
 
-### 🎟️ Cinema Ticket Application
-
-A Node.js application implementing cinema ticket pricing and validation rules using test-driven development principles.
-
-**Focus:** JavaScript, Node.js, Jest, unit testing and TDD
-
+**Stack:** JavaScript · Node.js · Jest · TDD
 [View repository](https://github.com/Gaurang58/dwp-cinema-tickets-node)
 
 ---
 
-### 🌐 Personal Portfolio
+## 💼 Experience
 
-My personal developer portfolio presenting my professional background, technical skills and software projects.
+**Full Stack Developer  — Anima People** · Oct 2026 – Present
+- Build features for an AI-driven cybersecurity platform (Next.js, Node.js, TypeScript, PostgreSQL) ahead of a 300-user pilot
+- Rewrote the developer onboarding guide (macOS setup, troubleshooting) so new developers can run the platform locally
 
-**Focus:** Frontend development, responsive design and project presentation
+**Software Engineer Trainee — Marks & Spencer** · Aug 2025 – Jan 2026
+- Built pull-request test environments on Azure Kubernetes Service (AKS), automated with GitHub Actions
+- Set up OpenID Connect (OIDC) between GitHub Actions and Azure, removing long-lived secrets from CI/CD
+- Worked on Java Spring Boot services and REST APIs for an internal merchandising platform
 
-[View live website](https://gaurang-portfolio-nine.vercel.app/) ·
-[View repository](https://github.com/Gaurang58/gaurang-portfolio)
-
----
-
-## 💼 Professional Experience
-
-### 🏢 Software Engineer Trainee — Marks & Spencer
-
-**August 2025 – January 2026**
-
-* Supported backend application changes, testing, configuration and maintenance within an Agile delivery environment.
-* Validated REST API responses, application behaviour, technical requirements and data flows.
-* Assisted with defect investigation by reviewing logs, API responses and environment-related changes.
-* Worked with Git-based workflows, pull requests, CI/CD pipelines and structured release practices.
-* Collaborated with developers, testers, cloud engineers and delivery teams to support application quality and release readiness.
-
-### 💻 Software Engineer — Anikaay Integration
-
-**July 2022 – August 2023**
-
-* Supported backend development for a property-booking platform using Node.js, Express.js and REST APIs.
-* Built and updated API endpoints for customer, booking and service-related workflows.
-* Worked with SQL and NoSQL databases to store, retrieve, update and validate application data.
-* Practised unit and integration testing using Jest and test-driven development principles.
-* Used application logs and Grafana dashboards to investigate errors and understand system behaviour.
+**Software Engineer Associate — Anikaay Integration** · Jul 2022 – Aug 2023
+- Built Node.js and Express REST APIs, cutting response times by 25%
+- Reduced post-release defects by 20% with Jest and Mocha tests in CI
+- Cut manual deployment effort by 30% with Docker and GitLab CI/CD
 
 ---
 
 ## 🎓 Education
 
-### MSc Software Engineering
-
-**University of Westminster**
-2023–2025
-
-### Bachelor of Management Studies
-
-**University of Mumbai**
-2019–2022
+**MSc Software Engineering (Merit)** — University of Westminster · 2023 – 2024
+**Bachelor of Management Studies (Digital Marketing)** — University of Mumbai · 2019 – 2022
 
 ---
 
-## 📚 Current Focus
+## 📫 Let's talk
 
-I am currently strengthening my knowledge in:
-
-* 🧩 Backend application architecture
-* 🔗 API design and integration
-* 🧪 Automated testing and software quality
-* 🚀 CI/CD and deployment workflows
-* ☁️ Cloud-based application development
-* 🤖 AI-assisted development and workflow automation
-
----
-
-## 📫 Contact
-
-I am open to software development opportunities and conversations about backend, API and automation projects.
-
-* 🌐 **Portfolio:** [gaurang-portfolio-nine.vercel.app](https://gaurang-portfolio-nine.vercel.app/)
-* 💼 **GitHub:** [github.com/Gaurang58](https://github.com/Gaurang58)
-* 📧 **Email:** [gaurangjagtap@gmail.com](mailto:gaurangjagtap@gmail.com)
-
----
-
-<div align="center">
-
-✨ Thank you for visiting my profile.
-
-</div>
+Hiring for a full stack or backend role, or just want to talk tech? Reach me through my
+[portfolio](https://gaurang-portfolio-nine.vercel.app/), [LinkedIn](https://www.linkedin.com/in/gaurang-jagtap-013745244/) or [email](mailto:gaurangjagtap@gmail.com).
